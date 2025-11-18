@@ -32,10 +32,6 @@ export default function UserProfile({name, email, image}: { name: string, email:
 
     const ref = outsideClick(() => setIsOpen(false))
 
-    function updateProfile() {
-        router.push("/userprofile")
-    }
-
     async function handleLogout() {
         try {
             setLoading(true)
@@ -75,7 +71,7 @@ export default function UserProfile({name, email, image}: { name: string, email:
                                 ease: "easeOut"
                             }}
                             ref={ref} className={`absolute h-[300px] w-[300px] right-0 top-17 p-4 flex flex-col justify-between rounded-3xl bg-black/10 backdrop-blur-md border border-gray-500/40`}>
-                            <div onClick={updateProfile} className={`cursor-pointer absolute right-4 top-4 hover:bg-neutral-300/15 bg-neutral-400/15 border border-white/10 p-3 rounded-full`}>
+                            <div className={`cursor-pointer absolute right-4 top-4 hover:bg-neutral-300/15 bg-neutral-400/15 border border-white/10 p-3 rounded-full`}>
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="#FFFFFF" fill="none">
                                     <path d="M3.78181 16.3092L3 21L7.69086 20.2182C8.50544 20.0825 9.25725 19.6956 9.84119 19.1116L20.4198 8.53288C21.1934 7.75922 21.1934 6.5049 20.4197 5.73126L18.2687 3.58024C17.495 2.80658 16.2406 2.80659 15.4669 3.58027L4.88841 14.159C4.30447 14.7429 3.91757 15.4947 3.78181 16.3092Z" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                                     <path d="M14 6L18 10" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
